@@ -2,4 +2,29 @@
 * Game Modes
  * Singleplayer mode
  * Multiplayer mode
+  * user names
+   * random user names when connecting
+  * connecting / disconnecting
+  * replication of other players (#1)
+   * position (only when changed)
 * Chat
+* Player movement
+ * turning
+ * acceleration
+  * particle effects while accelerating (#1)
+ * collision detection
+  * explosion animation
+ * respawning
+* World
+ * asteroids
+* GUI
+ * show player position coordinates
+ * player names rendered besides player
+ * fps counter
+* World Rendering
+ * star background / parallax effect
+ * sun
+ * earth
+ * satellite
+* Server
+ * heart beat
