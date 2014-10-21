@@ -17,14 +17,24 @@
  * respawning
 * World
  * asteroids
-* GUI
- * show player position coordinates
- * player names rendered besides player
- * fps counter
-* World Rendering
- * star background / parallax effect
- * sun
- * earth
- * satellite
+ * ships
+ * checkpoints
+ * start
+ * finish
+ * arrows
+* Graphics
+ * GUI
+  * visbility toggle
+  * windows
+  * show player position coordinates
+  * player names rendered besides player
+  * fps counter
+ * World Rendering
+  * star background / parallax effect
+  * sun
+  * earth
+  * satellite
+ * Fullscreen
 * Server
  * heart beat
+* Racing
