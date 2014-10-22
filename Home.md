@@ -1,4 +1,17 @@
+# Vision
+Asteroid Racers is a multiplayer browser game that lets you race against other players with your spaceship in weightlessness of outer space.
+
 # Features
+
+* Player movement
+ * turning
+ * acceleration
+  * particle effects while accelerating (#1)
+ * collision detection
+  * explosion animation
+ * respawning
+* Racing
+
 * Game Modes
  * Singleplayer mode
  * Multiplayer mode
@@ -8,13 +21,6 @@
   * replication of other players (#1)
    * position (only when changed)
 * Chat
-* Player movement
- * turning
- * acceleration
-  * particle effects while accelerating (#1)
- * collision detection
-  * explosion animation
- * respawning
 * World
  * asteroids
  * ships
@@ -37,4 +43,3 @@
  * Fullscreen
 * Server
  * heart beat
-* Racing
