@@ -3,8 +3,8 @@
 ## 1.0
 
 ### 0.6
-+ [Move player physics to server](https://github.com/BitAlchemists/Asteroid-Racers/issues/16)
-+ Racing mode
++ [#16 Move player physics to server](https://github.com/BitAlchemists/Asteroid-Racers/issues/16)
++ [[Racing Mode]]
 
 ### 0.7
 + Public Viewing Mode
