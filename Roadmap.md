@@ -1,24 +1,30 @@
-# Versions
-## v0.6
+# Milestones
+
+## Milestone 3 - Racing Mode
++ Racing mode
+  + state machine
+    + join game
+    + leave game
+  + start circle
+    + start positions
+    + rendering
+    + fix players in space
+  + finish circle
+  + player list with coordinates/points
+
+### v0.6
 + RaceController & UI
 
-## v0.7
+### v0.7
 + Public Viewing Mode
 
-## v0.8
+
+## Post 1.0
 + User Account System
-
-## v0.9
 + Tutorial
-
-## v1.1
 + Level Loading
 + Level Editor
-
-## v1.2
 + Ladders/Contests
-
-## v1.3
 + Ship Upgrades
 
 ## v2.0
