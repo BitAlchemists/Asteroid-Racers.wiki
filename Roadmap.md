@@ -1,6 +1,6 @@
 # Milestones
 
-## Milestone 3 - Racing Mode
+## 1.0
 + Racing mode
   + state machine
     + join game
@@ -12,10 +12,10 @@
   + finish circle
   + player list with coordinates/points
 
-### v0.6
+### 0.6
 + RaceController & UI
 
-### v0.7
+### 0.7
 + Public Viewing Mode
 
 
