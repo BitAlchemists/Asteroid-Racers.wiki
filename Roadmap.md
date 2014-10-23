@@ -1,19 +1,10 @@
 # Milestones
 
 ## 1.0
-+ Racing mode
-  + state machine
-    + join game
-    + leave game
-  + start circle
-    + start positions
-    + rendering
-    + fix players in space
-  + finish circle
-  + player list with coordinates/points
 
 ### 0.6
-+ RaceController & UI
++ [Move player physics to server](https://github.com/BitAlchemists/Asteroid-Racers/issues/16)
++ Racing mode
 
 ### 0.7
 + Public Viewing Mode
