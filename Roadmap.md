@@ -1,14 +1,8 @@
 # Milestones
 
 ## 1.0
-
 ### 0.6
 + [#16 Move player physics to server](https://github.com/BitAlchemists/Asteroid-Racers/issues/16)
-+ [[Racing Mode]]
-
-### 0.7
-+ Public Viewing Mode
-
 
 ## Post 1.0
 + User Account System
