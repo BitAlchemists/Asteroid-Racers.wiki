@@ -5,5 +5,6 @@
   * [[Release Checklist]]   
 * [[Features]]  
   * [[Racing Mode]]
+  * [[Chat]]
 * [[Architecture]]  
   * [[Messages]]  
