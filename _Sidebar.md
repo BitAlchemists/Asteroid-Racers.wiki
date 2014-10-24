@@ -1,8 +1,9 @@
-Architecture
-ChangeLog
-Features
-Home
-Messages
-Racing Mode
-Release Checklist
-Roadmap
+* [[Home]]  
+* Development
+  * [[Roadmap]]
+  * [[ChangeLog]] 
+  * [[Release Checklist]]   
+* [[Features]]  
+  * [[Racing Mode]]
+* [[Architecture]]  
+  * [[Messages]]  
