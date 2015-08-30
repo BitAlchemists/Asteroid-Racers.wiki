@@ -12,7 +12,7 @@ Open questions
 ## Prerace
 
 Questions:
-* How does this face get triggered?
+* How does this phase gets triggered?
 * How to players join the race?
 * How are they transfered to the starting position?
   * Are they fixed in the starting position?
@@ -32,3 +32,13 @@ Questions:
   * GUI?
 
 + player list with coordinates/points
+
+# Current solution
+For now, players join the race by touching the racing portal.
+When players are in the race, they get sent additional messages from the server
+
+## Race Messages
+
+### Join Race
+### Race Event
+### Leave Race
