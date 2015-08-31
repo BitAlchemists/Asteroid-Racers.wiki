@@ -40,5 +40,8 @@ When players are in the race, they get sent additional messages from the server
 ## Race Messages
 
 ### Join Race
+- startPortalEntityId
 ### Race Event
+- Phase: {Registration, Countdown, Race, Debrief}
+- 
 ### Leave Race
